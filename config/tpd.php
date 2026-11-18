@@ -21,8 +21,8 @@ return [
     | Update TPD_BASE_URL and TPD_FRAME_ANCESTORS in .env if the site domain
     | changes before launch.
     */
-    'tpd_base_url' => rtrim((string) env('TPD_BASE_URL', 'https://tpd.tarctpc.com'), '/'),
-    'frame_ancestors' => trim((string) env('TPD_FRAME_ANCESTORS', env('TPD_ALLOWED_FRAME_ANCESTORS', "'self' https://tpd.tarctpc.com http://localhost:* http://127.0.0.1:*"))),
+    'tpd_base_url' => rtrim((string) env('TPD_BASE_URL', 'https://dashboard.traveladvisorresourcecenter.com'), '/'),
+    'frame_ancestors' => trim((string) env('TPD_FRAME_ANCESTORS', env('TPD_ALLOWED_FRAME_ANCESTORS', "'self' https://dashboard.traveladvisorresourcecenter.com https://tpd.tarctpc.com http://localhost:* http://127.0.0.1:*"))),
 
     /*
     |--------------------------------------------------------------------------
